@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_46cda9058ed03db793f352b0571f0335 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_46cda9058ed03db793f352b0571f0335" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_46cda9058ed03db793f352b0571f0335 = L.map(
+                "map_46cda9058ed03db793f352b0571f0335",
+                {
+                    center: [-15.0, -55.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9ab607b220a81d98c55085615426f68a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9ab607b220a81d98c55085615426f68a.addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var heat_map_e6022901fe327c597aa89cd0a944d833 = L.heatLayer(
+                [[-22.9, -43.17, 0.6883240424882822], [-23.55, -46.63, 0.39559197936600404], [-15.79, -47.88, 0.5816196577640955], [-12.97, -38.5, 0.8569770086252322], [-3.1, -60.02, 1.0], [-25.42, -49.27, 0.18], [-8.05, -34.88, 0.8889519372105279], [-22.87, -43.46, 0.714477077959897]],
+                {
+  "minOpacity": 0.35,
+  "maxZoom": 18,
+  "radius": 30,
+  "blur": 18,
+}
+            );
+        
+    
+            heat_map_e6022901fe327c597aa89cd0a944d833.addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var circle_marker_eabf02ba01684d3255bc313108216063 = L.circleMarker(
+                [-22.9, -43.17],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_eabf02ba01684d3255bc313108216063.bindTooltip(
+                `<div>
+                     <b>Rio de Janeiro</b><br>23.6°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e12c89332c93add84b9f5ec5b0304a2b = L.marker(
+                [-22.9, -43.17],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_a9f9670e159e899467bd9fa7bbc7af7c = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e23.6\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_e12c89332c93add84b9f5ec5b0304a2b.setIcon(div_icon_a9f9670e159e899467bd9fa7bbc7af7c);
+            
+    
+            var circle_marker_b0e03f50864e0ed0c16fd16a2c01da29 = L.circleMarker(
+                [-23.55, -46.63],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_b0e03f50864e0ed0c16fd16a2c01da29.bindTooltip(
+                `<div>
+                     <b>São Paulo</b><br>20.1°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_55e9358883739b8284032132860bcba3 = L.marker(
+                [-23.55, -46.63],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_c5e128c9b20b9079508d451dd6fce66e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e20.1\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_55e9358883739b8284032132860bcba3.setIcon(div_icon_c5e128c9b20b9079508d451dd6fce66e);
+            
+    
+            var circle_marker_7fda131fbb4fd0ce2cadea8fcef67615 = L.circleMarker(
+                [-15.79, -47.88],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_7fda131fbb4fd0ce2cadea8fcef67615.bindTooltip(
+                `<div>
+                     <b>Brasília</b><br>22.3°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_961679e6e39cfa46905b1d58b729ee5a = L.marker(
+                [-15.79, -47.88],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_e6c924cf74ad9c849d59632cb478ab5e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e22.3\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_961679e6e39cfa46905b1d58b729ee5a.setIcon(div_icon_e6c924cf74ad9c849d59632cb478ab5e);
+            
+    
+            var circle_marker_5eb0d019249a98ee35862b5706509b4c = L.circleMarker(
+                [-12.97, -38.5],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_5eb0d019249a98ee35862b5706509b4c.bindTooltip(
+                `<div>
+                     <b>Salvador</b><br>25.6°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_33bf168131cea75fa1939bbd4485305f = L.marker(
+                [-12.97, -38.5],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_db91f352215969c5eb3a0aedd19ac9bc = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e25.6\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_33bf168131cea75fa1939bbd4485305f.setIcon(div_icon_db91f352215969c5eb3a0aedd19ac9bc);
+            
+    
+            var circle_marker_9b816e232bf9448e1f588d4953dd3fb4 = L.circleMarker(
+                [-3.1, -60.02],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_9b816e232bf9448e1f588d4953dd3fb4.bindTooltip(
+                `<div>
+                     <b>Manaus</b><br>27.4°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a29fa8d855c3fded38eee36ce276e439 = L.marker(
+                [-3.1, -60.02],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_9eab5594099794b90cc16f7b1668bdb9 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e27.4\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_a29fa8d855c3fded38eee36ce276e439.setIcon(div_icon_9eab5594099794b90cc16f7b1668bdb9);
+            
+    
+            var circle_marker_c7c71a416cb936576f96930419dcd0fe = L.circleMarker(
+                [-25.42, -49.27],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_c7c71a416cb936576f96930419dcd0fe.bindTooltip(
+                `<div>
+                     <b>Curitiba</b><br>17.5°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0433c928cec1f47ec6e7e726564361bf = L.marker(
+                [-25.42, -49.27],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_9ac4698dcc2b284ec75f165346ba6fda = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e17.5\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_0433c928cec1f47ec6e7e726564361bf.setIcon(div_icon_9ac4698dcc2b284ec75f165346ba6fda);
+            
+    
+            var circle_marker_29c5566e9b142df48af646cba9a70820 = L.circleMarker(
+                [-8.05, -34.88],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_29c5566e9b142df48af646cba9a70820.bindTooltip(
+                `<div>
+                     <b>Recife</b><br>26.0°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4fe3adae922967542238a35366eb689e = L.marker(
+                [-8.05, -34.88],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_f5c57da64ab9227827a623d86b1e88a5 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e26.0\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_4fe3adae922967542238a35366eb689e.setIcon(div_icon_f5c57da64ab9227827a623d86b1e88a5);
+            
+    
+            var circle_marker_9b7d44612741af327dce992372ca45ed = L.circleMarker(
+                [-22.87, -43.46],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffff", "fillOpacity": 0.012, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 58, "stroke": false, "weight": 3}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            circle_marker_9b7d44612741af327dce992372ca45ed.bindTooltip(
+                `<div>
+                     <b>Bangu</b><br>23.9°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bc45a622adc6b6d6eb503d162875ed6a = L.marker(
+                [-22.87, -43.46],
+                {
+}
+            ).addTo(map_46cda9058ed03db793f352b0571f0335);
+        
+    
+            var div_icon_bf0c41fb2e4119e99f268b100db19a01 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px;font-weight:700;color:#fff;text-align:center;line-height:22px;width:80px;text-shadow:0 0 4px #000,0 0 10px #000;pointer-events:none;\"\u003e23.9\u00b0C\u003c/div\u003e",
+  "iconSize": [80, 22],
+  "iconAnchor": [40, 11],
+  "className": "empty",
+});
+        
+    
+                marker_bc45a622adc6b6d6eb503d162875ed6a.setIcon(div_icon_bf0c41fb2e4119e99f268b100db19a01);
+            
+</script>
+</html>
